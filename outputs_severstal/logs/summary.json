@@ -1,0 +1,77 @@
+{
+  "best_epoch": 11,
+  "best_val_dice_mean": 0.721725344657898,
+  "test_segmentation": {
+    "dice_per_class": [
+      0.6669082045555115,
+      0.7043434381484985,
+      0.6797860860824585,
+      0.8273675441741943
+    ],
+    "dice_mean": 0.7196013182401657,
+    "iou_per_class": [
+      0.6016145944595337,
+      0.6830110549926758,
+      0.5282260775566101,
+      0.776282787322998
+    ],
+    "iou_mean": 0.6472836285829544,
+    "pixel_confusion": {
+      "per_class": [
+        {
+          "class_id": 1,
+          "tn": 174457748,
+          "fp": 157442,
+          "fn": 72146,
+          "tp": 162712
+        },
+        {
+          "class_id": 2,
+          "tn": 174687944,
+          "fp": 99776,
+          "fn": 13698,
+          "tp": 48630
+        },
+        {
+          "class_id": 3,
+          "tn": 161278006,
+          "fp": 5184242,
+          "fn": 819202,
+          "tp": 7568598
+        },
+        {
+          "class_id": 4,
+          "tn": 172645261,
+          "fp": 677647,
+          "fn": 186051,
+          "tp": 1341089
+        }
+      ],
+      "micro": {
+        "tn": 683068959,
+        "fp": 6119107,
+        "fn": 1091097,
+        "tp": 9121029
+      }
+    },
+    "pixel_roc_auc": {
+      "class_1": 0.9993510017982297,
+      "class_2": 0.9993309985322653,
+      "class_3": 0.9909501510356054,
+      "class_4": 0.9989674152070607,
+      "micro": 0.997390116647132
+    },
+    "pixel_average_precision": {
+      "class_1": 0.7205996746497796,
+      "class_2": 0.44240030764568233,
+      "class_3": 0.8538704671920628,
+      "class_4": 0.9489425231302863,
+      "micro": 0.8701131938878578
+    }
+  },
+  "notes": {
+    "best_checkpoint": "C:/Users/Amir/Desktop/lab_19_02_26/data_dir\\outputs_severstal\\checkpoints\\best.pt",
+    "last_checkpoint": "C:/Users/Amir/Desktop/lab_19_02_26/data_dir\\outputs_severstal\\checkpoints\\last.pt",
+    "threshold": 0.5
+  }
+}
